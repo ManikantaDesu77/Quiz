@@ -1,0 +1,187 @@
+:root {
+    --dark-slate: #4A4A4A;
+    --light-silver: #858282;
+    --pale-cream: #FFFFE3;
+    --steel-blue: #0d0d0d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--light-silver);
+    color: var(--dark-slate);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-container {
+    background-color: var(--pale-cream);
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(74, 74, 74, 0.15);
+    padding: 40px;
+    border: 1px solid var(--light-silver);
+}
+
+.screen {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Typography & Forms */
+h1, h2 {
+    color: var(--steel-blue);
+    margin-bottom: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 2px solid var(--light-silver);
+    border-radius: 6px;
+    background-color: #fff;
+    color: var(--dark-slate);
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: var(--steel-blue);
+}
+
+/* Buttons */
+.primary-btn {
+    background-color: var(--steel-blue);
+    color: var(--pale-cream);
+    border: none;
+    padding: 14px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.primary-btn:hover {
+    background-color: var(--dark-slate);
+}
+
+.primary-btn:disabled {
+    background-color: var(--light-silver);
+    cursor: not-allowed;
+}
+
+/* Quiz Specific */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--light-silver);
+    font-weight: 600;
+}
+
+.timer {
+    color: var(--steel-blue);
+    font-size: 1.1em;
+}
+
+.progress-container {
+    margin: 10px 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: var(--light-silver);
+    border-radius: 4px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: var(--steel-blue);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.option-btn {
+    background-color: transparent;
+    border: 2px solid var(--light-silver);
+    color: var(--dark-slate);
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-btn:hover:not(:disabled) {
+    border-color: var(--steel-blue);
+    background-color: rgba(109, 129, 150, 0.1);
+}
+
+.option-btn.selected {
+    background-color: var(--steel-blue);
+    color: var(--pale-cream);
+    border-color: var(--steel-blue);
+}
+
+.error {
+    color: #d9534f;
+    font-size: 14px;
+}
+
+.result-details {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--light-silver);
+}
+
+.score-display {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--light-silver);
+}
+
+.score {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--steel-blue);
+}
